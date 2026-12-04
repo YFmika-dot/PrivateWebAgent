@@ -35,7 +35,7 @@ batch 支持 click(selector)、fill(selector,text)、press(selector,key)、wait(
 ## 4. AI 远程调用
 可配合 [YFY-LocalMCP](https://github.com/YFmika-dot/YFY-LocalMCP)，通过 OpenAI Secure MCP Tunnel 将 ChatGPT 工具调用转发至本机终端；直接联网和可选 HTTP 代理的部署步骤见该仓库。浏览器网络与 Tunnel 出站网络独立。也可使用其他受信任的本地终端或 MCP 客户端。此项目负责执行，AI 助手负责规划与筛选。
 
-## 5. 排查与安全
+## 5. 常见问题
 - 401/403：确认网站权限，必要时通过对应 profile 重新登录。
 - 429：停止批量检索，按网站要求退避。
 - profile 占用：先关闭同 profile 的登录窗口或等待已有任务结束。
@@ -43,10 +43,9 @@ batch 支持 click(selector)、fill(selector,text)、press(selector,key)、wait(
 - 中文关键词：使用 UTF-8 终端，直接传真实关键词，由程序进行 URL 编码。
 - MCP 失联：检查 Tunnel Dashboard 与工具连通性。
 
-profiles、Cookie、认证数据、日志及本地配置仅保留在自己的电脑上。仅在获得授权的网站上操作，遵守网站访问规则。涉及提交表单、发送消息或购买的操作应先由用户确认。测试使用独立 profile。自测覆盖后台浏览器、点击输入、读取和跨进程 Cookie 持久化。
+浏览器会话保存在 profiles/。运行 selftest.py 可验证后台启动、页面交互和会话持久化。
 
 ## 6. Related projects
-This repository is a small CLI, not a hosted autonomous browser agent.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp)
 - [browser-use](https://github.com/browser-use/browser-use)
 - [OpenBrowser](https://github.com/buildingopen/openbrowser)
