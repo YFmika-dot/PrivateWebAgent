@@ -49,3 +49,7 @@ batch 支持 click(selector)、fill(selector,text)、press(selector,key)、wait(
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp)
 - [browser-use](https://github.com/browser-use/browser-use)
 - [OpenBrowser](https://github.com/buildingopen/openbrowser)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
